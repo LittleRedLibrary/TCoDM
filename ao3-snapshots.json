@@ -5,7 +5,7 @@
     "work_url": "https://archiveofourown.org/works/89729971",
     "title": "The Crew of Dracule Mihawk: A Cross Guild Romance"
   },
-  "generated_at": "2026-11-30T00:18:55-05:00",
+  "generated_at": "2026-11-30T19:42:01-05:00",
   "snapshots": [
     {
       "source": "historical",
@@ -1202,6 +1202,17 @@
       "source": "ao3_api",
       "chapters": 82,
       "hits": 1926,
+      "kudos": 20,
+      "comments": 30,
+      "public_bookmarks": 2,
+      "words": 427378,
+      "ao3_updated_at": "2026-11-16T00:00:00"
+    },
+    {
+      "observed_at": "2026-11-30T19:42:01-05:00",
+      "source": "ao3_api",
+      "chapters": 82,
+      "hits": 1939,
       "kudos": 20,
       "comments": 30,
       "public_bookmarks": 2,
